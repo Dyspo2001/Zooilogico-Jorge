@@ -4,6 +4,7 @@ package Zoo;
 import Zoo.Anfibio.Rana;
 import Zoo.Anfibio.Salamandra;
 
+import Zoo.Insecto.Escarabajo;
 import Zoo.Mamifero.Canguro;
 import Zoo.Reptiles.DragonDeKomodo;
 import Zoo.Mamifero.Leon;
@@ -44,6 +45,7 @@ public class Main {
         listaDeAnimales.add(new Iguana());
         listaDeAnimales.add(new PezGlobo());
         listaDeAnimales.add(new Avestruz());
+        listaDeAnimales.add(new Escarabajo());
 
         // Igualo la lista creada en la clase con la lista de todos los animales.
         // Asi conoce los animales de la lista y... podrá morderlos!!
